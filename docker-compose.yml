@@ -1,0 +1,8 @@
+version: "3.9"
+
+services:
+  budgetplan:
+    build: ./budgetplan-main
+    container_name: budgetplan_app
+    ports:
+      - "3000:80"
